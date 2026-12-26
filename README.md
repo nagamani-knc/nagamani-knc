@@ -97,7 +97,7 @@ A Python-based project for analyzing SSH authentication logs and identifying sus
 ## 🤝 Connect With Me
 
 - **GitHub:** [nagamani-knc](https://github.com/nagamani-knc)
-- **LinkedIn:** linkedin.com/in/nagamani-reddy-414023259
+- **LinkedIn:** [Nagamani KN](https://www.linkedin.com/in/nagamani-reddy-414023259/)
 - **Email:** maninagamani3283@gmail.com
 
 ---
