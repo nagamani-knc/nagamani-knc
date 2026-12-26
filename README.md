@@ -39,7 +39,7 @@ Currently seeking opportunities as a **SOC Analyst L1, VAPT Analyst or Cybersecu
 
 ## 💼 Professional Experience
 
-**Cybersecurity Trainee – VAPT | Softtek**
+**Cybersecurity Trainee – VAPT 
 - Performed network scanning and port identification using Nmap.
 - Practiced web application security testing using Burp Suite and PortSwigger labs.
 - Assessed vulnerabilities using CVSS severity scoring.
